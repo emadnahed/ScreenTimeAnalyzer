@@ -1,0 +1,27 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# PDF generation
+reportlab>=4.0.0
+
+# Cross-platform notifications
+plyer>=2.1.0
+
+# API framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+python-multipart>=0.0.6
+
+# Development dependencies (optional)
+# Install with: pip install -e ".[dev]"
+# pytest>=7.3.0
+# pytest-cov>=4.1.0
+# pytest-mock>=3.10.0
+# black>=23.3.0
+# flake8>=6.0.0
+# isort>=5.12.0
+# mypy>=1.0.0
+# pre-commit>=3.3.0
